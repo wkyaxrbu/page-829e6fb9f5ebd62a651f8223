@@ -1,0 +1,122 @@
+{
+  "version": 2,
+  "template_version": "d39ce472eeb3cc3f10e7",
+  "page_size": 20,
+  "site_id": "41bcecb43dfe002b63b751db",
+  "owner": "wkyaxrbu",
+  "repo": "page-829e6fb9f5ebd62a651f8223",
+  "title": "云速",
+  "mode": "repo",
+  "articles": [
+    {
+      "id": "829e6fb9f5ebd62a651f8223",
+      "a": "云速",
+      "b": "稳定全球clash加速器",
+      "entity": "云速",
+      "brand": "云速",
+      "separator": "|",
+      "path": "index.html",
+      "hash": "951e85f1be043d07aa9085f9652211104310342cd72c6c525ca13aeca6217d3b",
+      "content": {
+        "primary_entity": "云速",
+        "keyword1": "云速",
+        "keyword2": "稳定全球clash加速器",
+        "content": {
+          "AI_CLIENTS_INTRO": "按设备系统挑选订阅客户端，完成配置后即可使用。",
+          "AI_CLIENTS_TITLE": "设备客户端选择",
+          "AI_CLOSING_TEXT": "选好套餐后下载对应客户端，导入订阅即可开始使用。",
+          "AI_CLOSING_TITLE": "云速套餐与客户端配置",
+          "AI_DESCRIPTION": "，提供基础版、旗舰版与团队版三档订阅，月付与年付均可选，适配手机、电脑与路由器等多类终端。按设备数量与月流量选择合适的方案，再参照客户端文档完成订阅配置，即可在全球节点间切换使用。",
+          "AI_FEATURES_INTRO": "从套餐档位、设备数量到订阅周期，三项信息帮助快速判断。",
+          "AI_FEATURES_TITLE": "套餐与设备选择要点",
+          "AI_FEATURE_TEXT_1": "基础版每月100GB流量、3台设备，适合单人移动端日常使用。",
+          "AI_FEATURE_TEXT_2": "旗舰版每月300GB流量、5台设备，IPLC专线适合游戏与流媒体。",
+          "AI_FEATURE_TEXT_3": "团队版每月1000GB流量、20台设备，支持企业定制路由与专属节点。",
+          "AI_FEATURE_TITLE_1": "按流量选档",
+          "AI_FEATURE_TITLE_2": "按设备数选档",
+          "AI_FEATURE_TITLE_3": "按周期选档",
+          "AI_GUIDE_INTRO": "从选套餐到客户端导入订阅，三步完成基础配置。",
+          "AI_GUIDE_TITLE": "配置订阅三步",
+          "AI_HERO_INTRO": "云速提供多档订阅套餐，覆盖手机、电脑与路由器客户端，按设备数量与流量需求选择方案，导入订阅后即可连接全球节点使用。",
+          "AI_HERO_SUBTITLE": "云速订阅，多端配置",
+          "AI_HIGHLIGHT_1": "三档套餐按需选择",
+          "AI_HIGHLIGHT_2": "支持多设备同时在线",
+          "AI_HIGHLIGHT_3": "手机电脑路由器均可配",
+          "AI_PLANS_INTRO": "基础版每月15元、旗舰版每月35元、团队版每月85元，年付更优惠。",
+          "AI_PLANS_TITLE": "套餐对比",
+          "AI_STEP_TEXT_1": "根据日常设备数量与月流量，从基础版、旗舰版或团队版中选定订阅档位。",
+          "AI_STEP_TEXT_2": "查看所选套餐的流量额度、设备上限与线路类型，确认满足使用场景。",
+          "AI_STEP_TEXT_3": "安装对应系统客户端，按文档导入订阅链接并选择节点完成连接。",
+          "AI_STEP_TITLE_1": "选择服务",
+          "AI_STEP_TITLE_2": "查看适配要求",
+          "AI_STEP_TITLE_3": "配置订阅",
+          "AI_VISUAL_TITLE": "云速多端订阅配置",
+          "AI_FAQ_ANSWER_1": "基础版适合轻度使用，每月 100GB 流量、3 台设备同时在线，年付仅需 ¥150。",
+          "AI_FAQ_ANSWER_2": "旗舰版每月 300GB 流量、5 台设备，含 IPLC 专线游戏加速与优先工单支持，年付 ¥350。",
+          "AI_FAQ_ANSWER_3": "团队版每月 1000GB 流量、20 台设备，提供 VIP 高带宽节点与企业定制路由，年付 ¥850。",
+          "AI_FAQ_ANSWER_4": "可在手机、电脑或路由器上按客户端教程导入订阅，不同系统配置步骤略有差异。",
+          "AI_FAQ_ANSWER_5": "月付灵活，年付按两个月费用折算，长期使用选年付更划算。",
+          "AI_FAQ_INTRO": "订阅导入、设备限制与付费周期。",
+          "AI_FAQ_QUESTION_1": "基础版每月流量和设备数量是多少？",
+          "AI_FAQ_QUESTION_2": "旗舰版有哪些专线加速优势？",
+          "AI_FAQ_QUESTION_3": "团队版适合什么规模的使用场景？",
+          "AI_FAQ_QUESTION_4": "如何在手机或电脑上配置订阅？",
+          "AI_FAQ_QUESTION_5": "月付和年付怎么选更划算？",
+          "AI_FAQ_TITLE": "常见问题"
+        },
+        "plans": [
+          {
+            "name": "基础版",
+            "price": "¥15/月",
+            "annual_price": "按年付仅需 ¥150/年",
+            "features": [
+              "每月 100GB 极速流量",
+              "支持 3 台设备同时在线",
+              "解锁基础流媒体",
+              "普通线路节点池"
+            ]
+          },
+          {
+            "name": "旗舰版",
+            "price": "¥35/月",
+            "annual_price": "按年付仅需 ¥350/年",
+            "featured": true,
+            "features": [
+              "每月 300GB 极速流量",
+              "支持 5 台设备同时在线",
+              "全节点原生流媒体解锁",
+              "IPLC 专线游戏加速优化",
+              "7x24 优先工单支持"
+            ]
+          },
+          {
+            "name": "团队版",
+            "price": "¥85/月",
+            "annual_price": "按年付仅需 ¥850/年",
+            "features": [
+              "每月 1000GB 极速流量",
+              "支持 20 台设备同时在线",
+              "VIP 专属高带宽节点",
+              "支持企业定制路由",
+              "专属客户经理服务"
+            ]
+          }
+        ],
+        "clients": []
+      }
+    }
+  ],
+  "domain": {
+    "apex": "u88zx27.cn",
+    "host": "u88zx27.cn"
+  },
+  "file_hashes": {
+    "index.html": "7b9d0d43f87381c41acf39f7da070552f1dc31b7c6e4ea7f93ffb1a6274ea153",
+    "sitemap.xml": "ea7631f382361dc6cad5df1fa6345490fdfb3749a7b89eddd0d32fa309e9d036",
+    ".nojekyll": "12ae32cb1ec02d01eda3581b127c1fee3b0dc53572ed6baf239721a03d82e126",
+    "CNAME": "55f9517ae5e1ff5e3976d01b3cf6ef35b22806b40f0618f81852a05015e8f46c",
+    "robots.txt": "83775fe1b6f5c6c94ef3f0994a358bccedef284e51ea86fd4352bdd5f625e8bc",
+    "4bb8cedbbd156cfc648b0441292bafc2.txt": "25cb478707f7ab215c25bb4a3c0397dd76e0b8f83e723f3b69cd3739c0e6355f"
+  },
+  "revision": "0917d6ed363c7d2643effee1600c0bbc64d955801b203b26036962f79d316b6c"
+}
